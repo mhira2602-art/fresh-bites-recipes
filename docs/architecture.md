@@ -18,3 +18,16 @@ JSON
 Next.js / React
    ↓
 Website
+Main Responsibilities
+WordPress
+Manage articles
+Manage topics
+Manage authors
+Manage featured images
+Provide REST API data
+Next.js
+Render the website
+Fetch WordPress data
+Handle routing
+Display articles and topics
+Provide responsive UI
