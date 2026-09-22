@@ -1,0 +1,15 @@
+# Local WordPress installation
+/wordpress/*
+
+# Keep only our custom WordPress code
+!/wordpress/wp-content/
+!/wordpress/wp-content/plugins/
+!/wordpress/wp-content/plugins/portal-api/
+!/wordpress/wp-content/plugins/portal-api/**
+!/wordpress/wp-content/themes/
+!/wordpress/wp-content/themes/portal-theme/
+!/wordpress/wp-content/themes/portal-theme/**
+
+# Local environment files
+.env
+.env.*
