@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Recipe image coming soon">
+  <rect width="800" height="600" fill="#e8efe3"/>
+  <g fill="none" stroke="#2f7d4a" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- plate -->
+    <circle cx="400" cy="300" r="62"/>
+    <circle cx="400" cy="300" r="36"/>
+    <!-- fork -->
+    <path d="M286 238v34a14 14 0 0 0 28 0v-34M300 238v124M300 286v76"/>
+    <!-- knife -->
+    <path d="M500 238c26 14 30 52 0 84v40M500 238v124"/>
+  </g>
+</svg>

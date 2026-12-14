@@ -1,0 +1,29 @@
+<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group">
+
+	
+
+	<!-- wp:query {"query":{"perPage":10,"postType":"post","order":"desc","orderBy":"date"}} -->
+	<div class="wp-block-query">
+
+		<!-- wp:post-template -->
+
+			<!-- wp:post-title {"isLink":true} /-->
+
+			<!-- wp:post-excerpt /-->
+
+			<!-- wp:post-date /-->
+
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-pagination /-->
+
+	</div>
+	<!-- /wp:query -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->

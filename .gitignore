@@ -1,15 +1,46 @@
-# Local WordPress installation
+# Exclude WordPress installation
 /wordpress/*
 
-# Keep only our custom WordPress code
+# Allow wp-content
 !/wordpress/wp-content/
-!/wordpress/wp-content/plugins/
-!/wordpress/wp-content/plugins/portal-api/
-!/wordpress/wp-content/plugins/portal-api/**
-!/wordpress/wp-content/themes/
-!/wordpress/wp-content/themes/portal-theme/
-!/wordpress/wp-content/themes/portal-theme/**
 
-# Local environment files
+# Exclude everything inside wp-content initially
+/wordpress/wp-content/*
+
+# Allow plugins and themes directories
+!/wordpress/wp-content/plugins/
+!/wordpress/wp-content/themes/
+
+# Include only our custom plugin
+/wordpress/wp-content/plugins/*
+!/wordpress/wp-content/plugins/fresh-bites-core/
+!/wordpress/wp-content/plugins/fresh-bites-core/**
+
+# Include only our custom theme
+/wordpress/wp-content/themes/*
+!/wordpress/wp-content/themes/fresh-bites/
+!/wordpress/wp-content/themes/fresh-bites/**
+
+# Environment files and secrets
 .env
 .env.*
+!.env.example
+
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Next.js generated files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+
+# General generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.sql
+*.sql.gz

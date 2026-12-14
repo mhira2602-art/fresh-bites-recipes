@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "fresh-bites/recipe-meta",
+	"title": "Recipe Meta",
+	"category": "widgets",
+	"description": "Displays Recipe meta data (time, nutrition, ingredients) for the current Recipe post.",
+	"textdomain": "fresh-bites-core",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false
+	},
+	"render": "file:./render.php"
+}
